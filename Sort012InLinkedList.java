@@ -49,7 +49,7 @@ public class Sort012InLinkedList {
         }
 
         oneTail.next = twoHead.next;
-
+ 
         twoTail.next = null;
 
         zeroHead = zeroHead.next;
