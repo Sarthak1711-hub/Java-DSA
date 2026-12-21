@@ -7,7 +7,7 @@ class Node {
         this.val = val;
         this.next = null;
     }
-}
+} 
 
 public class SplitLinkedListIntoParts {
 
