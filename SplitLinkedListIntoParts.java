@@ -9,7 +9,7 @@ class Node {
     }
 } 
 
-public class SplitLinkedListIntoParts {
+public class SplitLinkedListIntoParts { 
 
     public static Node[] splitListToParts(Node head, int k) {
 
