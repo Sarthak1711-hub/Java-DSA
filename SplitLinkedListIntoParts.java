@@ -13,7 +13,7 @@ public class SplitLinkedListIntoParts {
 
     public static Node[] splitListToParts(Node head, int k) {
 
-        Node curr = head;
+        Node curr = head; 
         Node prev = null;
         Node temp = head;
         int len = 0;
