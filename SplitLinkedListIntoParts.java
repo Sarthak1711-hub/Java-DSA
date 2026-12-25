@@ -91,5 +91,5 @@ public class SplitLinkedListIntoParts {
             System.out.print("Part " + (i + 1) + ": ");
             printList(result[i]);
         }
-    } 
+    }  
 }
