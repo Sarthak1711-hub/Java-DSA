@@ -92,4 +92,4 @@ public class SplitLinkedListIntoParts {
             printList(result[i]);
         }
     }  
-}
+} 
