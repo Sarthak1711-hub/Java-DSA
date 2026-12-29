@@ -79,7 +79,7 @@ public class QueueUsingArray {
         System.out.println("Removed: " + q.dequeue());
         System.out.println("Front: " + q.peek());
         System.out.println("Size: " + q.size());
-        System.out.println("Is empty?: " + q.isEmpty());
+        System.out.println("Is empty?: " + q.isEmpty()); 
         
     }
 }
