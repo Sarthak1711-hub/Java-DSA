@@ -1,6 +1,6 @@
 ![Java](https://img.shields.io/badge/Java-17+-orange?style=flat-square&logo=openjdk)
-![Programs](https://img.shields.io/badge/Programs-133-red?style=flat-square)
-![Topics](https://img.shields.io/badge/Topics-13-blueviolet?style=flat-square)
+![Programs](https://img.shields.io/badge/Programs-160-red?style=flat-square)
+![Topics](https://img.shields.io/badge/Topics-14-blueviolet?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 # Java-DSA   
@@ -124,6 +124,7 @@ java FileName
 | `NodesBetweenCriticalPoints.java` | Min/max distance between critical points |
 | `FlattenMultiLevelLL.java` | Flatten a multi-level linked list |
 | `DeepCopyLinkedList.java` | Deep copy a linked list with random pointers |
+| `NextGreaterNodeInLinkedList.java` | Find the next greater value for each node |
 
 ### Stack
 | File | Description |
@@ -133,6 +134,34 @@ java FileName
 | `InsertAtBottomOfStack.java` | Insert an element at the bottom of a stack |
 | `MiddleElementOfStack.java` | Find the middle element of a stack |
 | `ValidParentheses.java` | Check for balanced/valid parentheses |
+| `StringIsValidUsingStack.java` | Check string validity using a stack |
+| `MinimumAddToMakeParenthesesValid.java` | Minimum additions to make parentheses valid |
+| `CheckSortedStack.java` | Check whether a stack is sorted |
+| `SortedInsertInStack.java` | Insert an element into a sorted stack |
+| `NextGreaterElement.java` | Next greater element |
+| `NextSmallerElement.java` | Next smaller element |
+| `PreviousGreaterElement.java` | Previous greater element |
+| `PreviousSmallerElement.java` | Previous smaller element |
+| `StockSpanProblem.java` | Stock span problem |
+| `DailyTemperature.java` | Days until a warmer temperature |
+| `LargestRectangleHistogram.java` | Largest rectangle in a histogram |
+| `AsteroidCollision.java` | Simulate asteroid collisions |
+| `CelebrityProblem.java` | Find the celebrity in a group |
+| `DecodeString.java` | Decode an encoded string |
+| `RemoveKDigits.java` | Remove K digits to form the smallest number |
+| `SimplifyPath.java` | Simplify a Unix-style file path |
+
+### Queue
+| File | Description |
+|------|-------------|
+| `QueueImplementation.java` | Queue implementation |
+| `QueueUsingStack.java` | Implement a queue using stacks |
+| `QueueReversal.java` | Reverse a queue |
+| `KElementsReversalInQueue.java` | Reverse the first K elements of a queue |
+| `InterleaveQueue.java` | Interleave the two halves of a queue |
+| `RecentCounter.java` | Count recent requests in a time window |
+| `FirstNegativeIntegerInWindow.java` | First negative integer in every window of size K |
+| `SlidingWindowMaximum.java` | Maximum of every sliding window |
 
 ### Matrix (2D Arrays)
 | File | Description |
@@ -155,6 +184,7 @@ java FileName
 | `ReverseWords.java` | Reverse words in a string |
 | `StringCompression.java` | Compress a string using counts |
 | `RemoveAdjacentDuplicates.java` | Remove adjacent duplicate characters |
+| `RemoveAdjacentDuplicatesInString.java` | Remove adjacent duplicates from a string |
 
 ### Recursion
 | File | Description |
@@ -200,6 +230,7 @@ java FileName
 |------|-------------|
 | `TwoSum.java` | Two Sum problem |
 | `ThreeSum.java` | Three Sum problem |
+| `BrowserHistory.java` | Browser back/forward history design |
 
 ## Tech Stack
 - Language: Java
