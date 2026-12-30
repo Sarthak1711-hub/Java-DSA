@@ -17,7 +17,7 @@ public class QueueReversal {
     }
 
     // Reverse the queue
-    public void reverse() {
+    public void reverse() { 
 
         // Step 1: Move elements from Queue to Stack
         while (!queue.isEmpty()) {
